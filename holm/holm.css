@@ -1,0 +1,132 @@
+.l-header .navbar .nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1010;
+}
+.l-header .navbar .nav > li {
+  float: none;
+  margin: 0;
+}
+.sd-account {
+  border: 0;
+  padding: 5px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  border-radius: 50%;
+  background: transparent url('/img/account.svg') center/30px no-repeat;
+  position: relative;
+}
+.sd-account img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+.sd-member .sd-account:after {
+  content: '✓';
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  font: 700 10px/15px Arial;
+  width: 15px;
+  border: 2px solid white;
+  color: #fff;
+  background: #00783c;
+  border-radius: 50%;
+}
+.sd-menu {
+  position: fixed;
+  inset: 60px 12px auto auto;
+  margin: 0;
+  padding: 5px;
+  background: white;
+  border: 1px solid #d0dad2;
+  border-radius: 8px;
+  min-width: 144px;
+  box-shadow: 0 5px 20px #183c2729;
+}
+.sd-menu a,
+.sd-menu button {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  border: 0;
+  background: none;
+  color: #182e21;
+  font: 15px/1.4 Arial;
+  text-align: left;
+  padding: 10px;
+  cursor: pointer;
+}
+.sd-menu :is(a, button):hover {
+  background: #eef6ef;
+}
+#sd-status {
+  position: fixed;
+  z-index: 2147483647;
+  bottom: 12px;
+  inset-inline: 12px;
+  background: #fff;
+  color: #213726;
+  padding: 12px;
+  text-align: center;
+  font: 14px Arial;
+}
+.lw-seo {
+  background: #fff;
+  border-top: 1px solid #dce4da;
+  color: #3c3c3c;
+  font: 16px/1.65 'Helvetica Neue', Arial, sans-serif;
+}
+.lw-in {
+  max-width: 760px;
+  margin: auto;
+  padding: 44px 20px 60px;
+}
+.lw-in h2 {
+  font-size: 25px;
+  font-weight: bold;
+  margin: 32px 0 12px;
+}
+.lw-in h2:first-child {
+  margin-top: 0;
+}
+.lw-in h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 19px 0 6px;
+}
+.lw-in p {
+  margin: 0 0 14px;
+}
+.lw-in a {
+  color: #126d41;
+}
+.l-header .navbar {
+  z-index: 1010;
+}
+.l-header .navbar .logo {
+  pointer-events: none;
+  background-image: url('/assets/images/sharedrop.svg');
+  background-size: min(100%, 161px) auto;
+}
+@media (max-width: 420px) {
+  .l-header .navbar .logo {
+    width: 147px;
+    background-size: contain;
+  }
+  .l-header .navbar .nav {
+    right: 6px;
+    gap: 2px;
+  }
+}
+@supports not selector(:popover-open) {
+  .sd-menu {
+    display: none;
+  }
+  .sd-auth:focus-within .sd-menu {
+    display: block;
+  }
+}

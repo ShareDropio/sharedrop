@@ -1,0 +1,22 @@
+{
+  "name": "sharedrop",
+  "title": "ShareDrop",
+  "description": "Direct browser-to-browser file transfer with optional sign-in and confirmed pairing.",
+  "themeColor": "#00934a",
+  "connectedAgents": false,
+  "ds": {
+    "indexes": {
+      "sddevices": ["owner", "guest", "secret", "peer", "ticket", "code", "expires"],
+      "sdguestmail": ["inbox", "expires"],
+      "sdlinks": ["lo", "hi", "key", "expires"],
+      "sdrequests": ["rid", "src", "dst", "expires"],
+      "sdbudgets": ["owner", "expires"]
+    },
+    "search": { "exclude": ["leases", "sddevices", "sdlinks", "sdrequests", "sdbudgets", "sdguestmail"] }
+  },
+  "web": {
+    "headers": [
+      { "path": "/*", "set": { "Referrer-Policy": "no-referrer", "X-Content-Type-Options": "nosniff" } }
+    ]
+  }
+}

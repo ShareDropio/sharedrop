@@ -1,0 +1,14 @@
+<section class="lw-seo" lang="en"><div class="lw-in">
+<h2>Send files from one browser to another</h2>
+<p>Open ShareDrop on both devices; no account is required. Connect with a code, or sign in on both devices to find your own devices automatically. Drop files on their device or select it to choose files. They decide whether to accept.</p>
+<h2>Link once, find each other from anywhere</h2>
+<p>Choose <b>Connect with a code</b>. On the other device, scan the QR code or enter the six digits. The first device must confirm with <b>Link</b>. If you don’t recognize the request, choose <b>Not mine</b>. Codes rotate and can be used only once. If a code expires, use the new code on the first device.</p>
+<p>Guest identity is temporary and belongs to this tab. Links involving a guest expire after 20 minutes of inactivity. Links between signed-in devices last up to 30 days of inactivity. Choose Forget in the pairing dialog to remove a link.</p>
+<h2>When the connection drops halfway</h2><p>Keep the page open and both devices awake. ShareDrop can attempt to resume an interrupted transfer while both tabs retain their files. Reloading a tab loses any unfinished transfer. Strict NATs, firewalls and VPNs can prevent a direct connection.</p>
+<h2>What the node sees</h2><p>Holm handles sign-in, device presence, pairing and connection setup. The file offer (including names and sizes) and WebRTC signaling pass through the node; file contents travel directly between the browsers. The receiver chooses Save after the transfer completes. There are no cloud uploads, ad scripts or third-party analytics in this port.</p>
+<p>For guests, the node holds setup messages briefly so the other browser can collect them. It does not store the file itself.</p>
+<h2>Questions about ShareDrop</h2><h3>Do the devices need to share a Wi-Fi network?</h3><p>No. This port discovers your own account’s online devices, not strangers on your network. Use a code if either browser is a guest or the accounts differ. Connecting across networks still requires a working direct WebRTC path.</p>
+<h3>Do I need to install anything?</h3><p>No app installation is required. Use a modern browser; signing in is optional.</p>
+<h3>Can I send to someone who is offline?</h3><p>No. Both browsers must be open. ShareDrop does not upload a copy for later.</p>
+<div class="lw-end">Adapted from <a href="https://github.com/LimeWireOfficial/sharedrop.io" rel="noreferrer">ShareDrop</a> by LimeWire and the original project by Szymon Nowak. <a href="/notices/ShareDrop.txt">License</a> · <a href="/notices/QRCode.txt">QR code license</a></div>
+</div></section>
